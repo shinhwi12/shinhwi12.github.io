@@ -6,6 +6,7 @@ chapter: 6
 published: "2026-11-13"
 excerpt: "라면 대신 다른 메뉴를 준비한 도윤과 식탁에 앉은 신휘. 엉뚱한 오해와 장난이 이어지는 사이, 도윤은 이상해진 일상을 점점 기다리기 시작한다."
 previous: "decadent-idol-next-door-vol-02-05"
+next: "decadent-idol-next-door-vol-02-07"
 ---
 
 ## 옆집 여자는 불륜하는 뱀파이어가 된다
