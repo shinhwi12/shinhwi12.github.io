@@ -6,6 +6,7 @@ chapter: 8
 published: "2026-11-29"
 excerpt: "복귀 공연을 마친 신휘와 도윤은 오래된 경양식집으로 향한다. 돈까스를 앞에 두고, 도윤은 자신이 아직 모르는 신휘의 시간을 다시 생각한다."
 previous: "decadent-idol-next-door-vol-02-07"
+next: "decadent-idol-next-door-vol-02-09"
 ---
 
 ## 옆집 여자는 돈까스가 먹고 싶다
