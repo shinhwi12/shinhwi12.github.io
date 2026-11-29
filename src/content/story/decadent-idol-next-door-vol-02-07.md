@@ -6,6 +6,7 @@ chapter: 7
 published: "2026-11-22"
 excerpt: "SHINHWI의 정식 복귀 라이브 당일, 도윤은 신휘가 직접 고른 무대를 지켜본다. 공연이 끝난 뒤에도, 오늘의 이야기는 아직 끝나지 않았다."
 previous: "decadent-idol-next-door-vol-02-06"
+next: "decadent-idol-next-door-vol-02-08"
 ---
 
 ## 옆집 여자는 MY STAGE에 있다
