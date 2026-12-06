@@ -6,6 +6,7 @@ chapter: 9
 published: "2026-11-29"
 excerpt: "스포트라이트 X가 25년 전 사라진 신휘와 지금의 SHINHWI가 같은 사람인지 묻는 예고를 내보낸다. 의혹이 퍼지는 밤, 도윤과 신휘는 마주 앉아 라면을 먹는다."
 previous: "decadent-idol-next-door-vol-02-08"
+next: "decadent-idol-next-door-vol-02-10"
 ---
 
 ## 옆집 여자는 지금을 살고 있다
