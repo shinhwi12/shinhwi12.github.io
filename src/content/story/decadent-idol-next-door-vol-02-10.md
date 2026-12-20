@@ -6,6 +6,7 @@ chapter: 10
 published: "2026-12-06"
 excerpt: "스포트라이트 X가 25년 전 신휘의 동아리 시절을 다룬 후속 영상을 공개한다. 오래된 이야기가 다시 떠오르는 가운데, 신휘는 도윤의 급식소를 찾는다."
 previous: "decadent-idol-next-door-vol-02-09"
+next: "decadent-idol-next-door-vol-02-11"
 ---
 
 ## 옆집 여자는 급식소에 있다
