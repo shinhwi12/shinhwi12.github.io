@@ -6,6 +6,7 @@ chapter: 11
 published: "2026-12-20"
 excerpt: "스포트라이트 X의 세 번째 영상이 공개되며 25년 전 사라진 신입생과 지금의 신휘를 둘러싼 의혹이 깊어진다. 도윤은 아직 모르는 이야기를 품은 채 신휘의 곁에 머문다."
 previous: "decadent-idol-next-door-vol-02-10"
+next: "decadent-idol-next-door-vol-02-12"
 ---
 
 ## 옆집 여자는 사라진 신입생이 아닌가
